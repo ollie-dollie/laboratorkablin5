@@ -10,7 +10,6 @@ int d = Convert.ToInt32(Console.ReadLine());
 if (a > b || b > c || c > d)
 {
     Console.WriteLine("Ошибка! Условие нарушено!");
-    return;
 }
 int s = 0; 
 for (int i = c; i <= d; i++) 
@@ -22,3 +21,4 @@ for (int i = c; i <= d; i++)
     }
 }
 Console.WriteLine(s);
+
